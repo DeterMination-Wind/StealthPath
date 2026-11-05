@@ -1,5 +1,7 @@
 # Stealth Path / 偷袭小道
 
+> [NOTE] 若有反馈，请发送反馈到bugsoc@qq.com / If you have any feedback, please send it to bugsoc@qq.com
+
 ## 中文
 
 > 让单位进攻时少走弯路，也少撞进敌方火力。
